@@ -257,6 +257,7 @@ function M.jump(count)
   end
   if not sm_S then
     if vim.o.hlsearch then
+      vim.fn.setreg("/", "") -- stop any previous search from being highlighted
       vim.v.hlsearch = 1 -- this is for UI plugins like noice.nvim that render the search count as virtualtext
     end
     utils.search_count.emit({ cur = idx, cnt = n, wrapped = wrapped, maxcount = 0 })
