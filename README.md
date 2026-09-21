@@ -37,6 +37,8 @@ if you have `lua_ls` set up, you can also enjoy autocompletion and
 hover documentation in your plugin config
 if you annotate the table with the `LDH.config` type.
 
+See [my personal config](https://github.com/akioweh/nvim/blob/main/lua/plugins/lsp-document-highlight.lua) as an example (`lazy.nvim`-based).
+
 ## lua api
 
 the module is called `lsp-document-highlight`.
